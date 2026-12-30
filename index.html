@@ -9,7 +9,7 @@
 <meta property="og:description" content="Real-time, multi-camera computer vision: detection, tracking, edge deployment and the backends behind them.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pugazhhhh.github.io/portfolio/">
-<meta property="og:image" content="https://pugazhhhh.github.io/portfolio/assets/share.jpg">
+<meta property="og:image" content="https://pugazhhhh.github.io/portfolio/assets/share.jpg?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Pugazhvendhan, Computer Vision Engineer">
@@ -129,10 +129,10 @@ h1{position:absolute;left:0;right:0;top:calc(var(--hy) - .62em);display:flex;jus
 .m .ch{position:sticky;min-height:100vh;border-radius:26px 26px 0 0;will-change:transform}.m .ch:first-child{border-radius:0;clip-path:inset(50%)}
 .ch>.in{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(26px,5vw,72px);align-items:center;width:100%}
 .ch.a{background:var(--floor);color:var(--plum)}.ch.b{background:var(--blush);color:var(--plum)}.ch.c{background:var(--rust);color:#fff}
-.ch h3{font-size:clamp(36px,4.6vw,66px);line-height:.98}
-.ch h3+p{margin-top:16px;font-size:18px}
-.ch li{padding-left:22px;position:relative;margin-top:12px}
-.ch li::before{content:"";position:absolute;left:0;top:.5em;width:9px;height:9px;background:currentColor}
+.kind{font-weight:600;font-size:17px;margin-bottom:12px}.ch h3{font-weight:900;font-size:clamp(44px,5.3vw,80px);line-height:.96}
+.use{margin-top:20px;font-size:clamp(17px,1.4vw,20px);max-width:34em}
+.nums{display:flex;gap:18px clamp(20px,2.6vw,40px);margin:28px 0 0}.nums div{min-width:min-content}.nums dt{font:900 clamp(32px,3.1vw,46px)/1 var(--big);white-space:nowrap}.nums dd{margin:6px 0 0;font-size:16px;line-height:1.35;max-width:11em}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.pills li{border:1.5px solid;border-radius:99px;padding:6px 14px;font-size:15px;font-weight:500}
 .tags{margin-top:20px;font-weight:600;font-size:15px}
 .shade{position:absolute;inset:0;background:#17100b;opacity:0;pointer-events:none}
 .ch svg{display:block;width:100%;height:auto}svg text{font-family:var(--text);font-weight:600}
@@ -144,6 +144,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;curso
 .bar b{font:900 34px/1 var(--big);margin-left:7px;vertical-align:-3px;font-variant-numeric:tabular-nums}
 .bar label{display:flex;align-items:center;gap:10px;min-height:44px}.bar input{width:96px;accent-color:var(--floor)}
 .bar button{min-height:44px;padding:0 14px;border:2px solid #fff;border-radius:8px;background:none;color:#fff;font:600 15px var(--text);cursor:pointer;margin-left:auto}
+@media(max-width:480px){.nums{gap:14px;justify-content:space-between}.nums dt{font-size:clamp(22px,6.7vw,30px)}.nums dd{font-size:14px}}
 @media(max-width:860px){.ch>.in{grid-template-columns:1fr}}
 
 /* Projects, skills, experience */
@@ -250,10 +251,10 @@ background:linear-gradient(var(--c),var(--c)) 0 0/24px 4px,linear-gradient(var(-
 <section class="hero" id="top">
   <div class="stage" id="stage">
     <div class="frame" id="frame">
-      <picture><source media="(min-aspect-ratio:1/1)" srcset="assets/bg-wide.webp?v=2" width="4320" height="1800"><img class="bg" id="bg" src="assets/bg.webp?v=11" width="2628" height="2400" alt=""></picture>
+      <picture><source media="(min-aspect-ratio:1/1)" srcset="assets/bg-wide.webp?v=4" width="4320" height="1800"><img class="bg" id="bg" src="assets/bg.webp?v=13" width="2628" height="2400" alt=""></picture>
       <div class="dusk"></div>
       <h1 aria-label="Pugazhvendhan"><span id="nA" aria-hidden="true">Pugazh</span><span id="nB" aria-hidden="true">vendhan</span></h1>
-      <img class="me" id="me" src="assets/me.webp?v=11" width="2100" height="2800" alt="Pugazhvendhan seen from behind in a white long-sleeved top, facing a garden tunnel hung with pink flowers" fetchpriority="high">
+      <img class="me" id="me" src="assets/me.webp?v=13" width="2100" height="2800" alt="Pugazhvendhan seen from behind in a white long-sleeved top, facing a garden tunnel hung with pink flowers" fetchpriority="high">
       <div class="scrim" id="scrim"></div>
       <!-- Real YOLO11m output for this photo: kept and rejected boxes, pose points; the outline comes from the cut-out -->
       <div class="eye" id="eye" aria-hidden="true"><svg viewBox="0 0 2100 2800"><g class="cand"><rect x="315" y="2023" width="135" height="302" style="--i:0"/><rect x="311" y="1824" width="217" height="501" style="--i:1"/><rect x="112" y="2209" width="237" height="487" style="--i:2"/><rect x="442" y="1822" width="88" height="273" style="--i:3"/><rect x="1899" y="2483" width="200" height="316" style="--i:4"/></g><path class="mask" pathLength="1" d="M1162 1374L1151 1374L1143 1377L1128 1376L1105 1385L1086 1396L1080 1404L1072 1408L1074 1415L1072 1423L1063 1421L1042 1437L1032 1439L1027 1445L1024 1453L1023 1486L1026 1493L1025 1503L1031 1512L1040 1517L1036 1528L1042 1535L1042 1553L1064 1573L1057 1581L1066 1586L1063 1604L1069 1627L1073 1634L1072 1649L1067 1656L1040 1672L1008 1683L937 1699L920 1706L913 1712L872 1790L862 1834L856 1849L857 1860L848 1892L836 1913L821 1967L823 1978L818 1995L820 2010L819 2035L824 2045L842 2063L855 2072L898 2082L922 2084L928 2089L929 2094L914 2195L907 2269L900 2303L901 2317L909 2331L896 2410L893 2469L895 2527L902 2577L902 2597L891 2667L882 2703L881 2778L878 2799L1038 2799L1038 2701L1045 2617L1056 2568L1079 2489L1084 2457L1088 2450L1092 2454L1094 2467L1096 2515L1101 2550L1105 2642L1104 2737L1096 2799L1258 2799L1260 2759L1259 2718L1262 2693L1264 2620L1278 2528L1275 2270L1273 2254L1263 2216L1278 2192L1279 2183L1269 2154L1264 2122L1269 2116L1300 2123L1354 2123L1361 2120L1372 2106L1381 2083L1384 2059L1383 2030L1385 2010L1383 1999L1373 1985L1375 1968L1358 1921L1357 1886L1329 1769L1319 1758L1294 1741L1249 1721L1216 1703L1187 1675L1187 1668L1190 1662L1197 1655L1197 1652L1204 1647L1206 1638L1209 1635L1205 1624L1210 1620L1215 1620L1221 1624L1226 1622L1226 1618L1231 1612L1230 1593L1250 1585L1250 1578L1258 1570L1258 1560L1270 1550L1273 1544L1268 1529L1274 1519L1273 1514L1269 1510L1269 1505L1273 1497L1275 1485L1267 1475L1263 1465L1262 1444L1257 1436L1243 1429L1226 1414L1215 1408L1216 1400L1212 1395L1205 1393L1190 1381L1176 1381z"/><g class="pose"><path pathLength="1" d="M1070 1536L958 1742M1210 1540L1274 1774M958 1742L1274 1774M958 1742L861 2018M861 2018L1003 2031M1274 1774L1329 2068M1329 2068L1199 2048M958 1742L983 2289M1274 1774L1201 2301M983 2289L1201 2301M983 2289L963 2640M1201 2301L1183 2661"/><circle cx="1070" cy="1536" r="9"/><circle cx="1210" cy="1540" r="9"/><circle cx="958" cy="1742" r="9"/><circle cx="1274" cy="1774" r="9"/><circle cx="861" cy="2018" r="9"/><circle cx="1329" cy="2068" r="9"/><circle cx="1003" cy="2031" r="9"/><circle cx="1199" cy="2048" r="9"/><circle cx="983" cy="2289" r="9"/><circle cx="1201" cy="2301" r="9"/><circle cx="963" cy="2640" r="9"/><circle cx="1183" cy="2661" r="9"/></g></svg>
@@ -281,29 +282,23 @@ background:linear-gradient(var(--c),var(--c)) 0 0/24px 4px,linear-gradient(var(-
   <a class="more rv" href="#skills">See the full stack <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7"/></svg></a></div></section>
 
 <section id="work" aria-label="Work in production">
-  <div class="pin" id="pin"><div class="veil" id="veil"><h2 id="wt">In production<span class="dot" id="dot"></span></h2><p class="lead">Three systems I built at Dwarfeye Labs.</p></div></div>
+  <div class="pin" id="pin"><div class="veil" id="veil"><h2 id="wt">In production<span class="dot" id="dot"></span></h2><p class="lead">Three systems I built as an AI/ML Developer at Dwarfeye Labs.</p></div></div>
   <div id="chs">
     <article class="ch a" id="case-footfall"><div class="in">
-      <div><h3>Counting footfall without counting the jitter</h3>
-      <p>Boxes shake, crowds overlap and cameras move. A simple line check counts the same person twice.</p>
-      <ul><li>Custom BoT-SORT tracking with Kalman filtering, Hungarian assignment and OSNet re-identification, refined through versions v3 to v10.</li>
-      <li>Crossings need a smoothed foot position and a confirmed direction, with camera motion compensated.</li>
-      <li>Five jobs run on separate threads: capture, inference, demographics, clip encoding and API dispatch. A slow step never blocks tracking.</li>
-      <li>A Django REST and PostgreSQL backend saves evidence clips and shows daily, date-range and peak-hour analytics.</li></ul>
-      <p class="tags">RTSP, FFmpeg, YOLOv8 ONNX, BoT-SORT, OSNet, Django</p></div>
+      <div><p class="kind">Footfall counting</p><h3>Count each visitor once, even in a crowd.</h3>
+      <p class="use">Shows a business how many people come in and go out, and when it gets busy, using its live cameras.</p>
+      <dl class="nums"><div><dt>14–15 FPS</dt><dd>on live camera feeds</dd></div><div><dt>In + out</dt><dd>counted separately</dd></div><div><dt>Peak hours</dt><dd>and daily reports</dd></div></dl>
+      <ul class="pills"><li>Object detection</li><li>People tracking</li><li>Real-time video</li></ul></div>
       <figure class="art"><div class="sim"><canvas id="cam" role="img" aria-label="Simulated shop floor: people walk across a counting line, each with a tracking box and a dot at their feet"></canvas><span class="live">Simulation</span></div>
       <div class="bar"><span>In<b id="nin">0</b></span><span>Out<b id="nout">0</b></span><label for="line">Move the line <input id="line" type="range" min="20" max="80" value="56"></label><button id="play" type="button">Pause</button></div>
       <figcaption>Drag the line. The person dithering beside it is never counted.</figcaption></figure>
     </div><div class="box" id="ring" style="--c:var(--plum)"></div></article>
 
     <article class="ch b" id="case-tables"><div class="in">
-      <div><h3>Knowing when a table is really occupied</h3>
-      <p>A multi-camera system that turns detections into table sessions, with turnover, persons served and average dwell time.</p>
-      <ul><li>A session opens only after a minimum presence and closes only after the table stays empty.</li>
-      <li>Staff are recognised by uniform colour and never open or extend a session.</li>
-      <li>DeepSORT matching runs in three stages, with a recovery pass for people hidden from view.</li>
-      <li>Streams reconnect by themselves, and each session reaches two backend APIs exactly once.</li></ul>
-      <p class="tags">DeepSORT, YOLOv8 ONNX, DirectML, FFmpeg, Django</p></div>
+      <div><p class="kind">Table occupancy</p><h3>Know when a table is really in use.</h3>
+      <p class="use">Shows how long guests stay and how often each table is used, without mistaking staff or passers-by for guests.</p>
+      <dl class="nums"><div><dt>14–15 FPS</dt><dd>on live camera feeds</dd></div><div><dt>Dwell time</dt><dd>average stay per table</dd></div><div><dt>Turnover</dt><dd>and persons served</dd></div></dl>
+      <ul class="pills"><li>Multi-camera</li><li>People tracking</li><li>Occupancy analytics</li></ul></div>
       <figure class="art"><svg viewBox="0 0 560 400" role="img" aria-label="Short gaps in raw detections become one continuous table session, and a brief pass-by is ignored">
     <rect width="560" height="400" fill="#fff"/>
     <g fill="#e9ddd8"><ellipse cx="292" cy="142" rx="104" ry="58"/></g>
@@ -319,12 +314,10 @@ background:linear-gradient(var(--c),var(--c)) 0 0/24px 4px,linear-gradient(var(-
     </div></article>
 
     <article class="ch c" id="case-ppe"><div class="in">
-      <div><h3>Spotting missing safety gear on live cameras</h3>
-      <p>Detects missing helmets, missing gloves and unauthorised entry in real time, then sends the evidence to a server.</p>
-      <ul><li>YOLOv8 models fine-tuned on domain-specific data and deployed to Modalix Devkit and Axelera edge devices.</li>
-      <li>A Django REST API receives alert frames and video clips from Windows clients.</li>
-      <li>I traced a silent data-loss bug to an image field changed to plain text, and restored uploads end to end.</li></ul>
-      <p class="tags">YOLOv8, ONNX, Modalix, Axelera, Django, PostgreSQL</p></div>
+      <div><p class="kind">Workplace safety</p><h3>Spot missing safety gear as it happens.</h3>
+      <p class="use">Watches live cameras for safety problems and sends an alert with evidence, so someone can act quickly.</p>
+      <dl class="nums"><div><dt>14–15 FPS</dt><dd>on live camera feeds</dd></div><div><dt>3 alerts</dt><dd>helmet, gloves and unauthorised entry</dd></div><div><dt>Evidence</dt><dd>photo and video clip</dd></div></dl>
+      <ul class="pills"><li>PPE detection</li><li>Edge AI</li><li>Real-time alerts</li></ul></div>
       <figure class="art"><svg viewBox="0 0 560 400" role="img" aria-label="Two workers: one wearing a helmet, one flagged for a missing helmet">
     <rect width="560" height="400" fill="#8a3415"/><path d="M0 318H560V400H0z" fill="#742a10"/>
     <path d="M205 362 330 330 340 352 215 382zM445 362 556 334V356L455 382z" fill="#5f210c"/>
